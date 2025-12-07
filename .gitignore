@@ -1,0 +1,27 @@
+# ===== Node modules =====
+
+popup-builder-cdn/node_modules/
+
+# ===== Build output =====
+
+popup-builder-cdn/dist-ssr/
+
+# ===== Environment variables =====
+
+.env
+**/*.log*
+logs/
+*.local
+node_modules
+
+# ===== Editor & OS files =====
+**/.DS_Store
+**/.idea/
+**/.vscode/*
+!frontend/.vscode/extensions.json
+!popup-builder-cdn/.vscode/extensions.json
+**/*.suo
+**/*.ntvs*
+**/*.njsproj
+**/*.sln
+**/*.sw?
